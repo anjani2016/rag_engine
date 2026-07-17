@@ -1,0 +1,75 @@
+# ==============================================================================
+# 1. LOCAL ENVIRONMENT VARIABLES & SENSITIVE CREDENTIALS
+# ==============================================================================
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+*.env
+*.pem
+*.key
+*.cert
+*.secret
+
+# ==============================================================================
+# 2. LOCAL ENVIRONMENT FOLDERS
+# ==============================================================================
+.venv/
+venv/
+ENV/
+env/
+project_env/
+node_modules/
+apps/web/node_modules/
+apps/web/.next/
+apps/web/out/
+
+# ==============================================================================
+# 3. AI AGENTS & IDE SYSTEM CACHES
+# ==============================================================================
+.agent/
+.cursor/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# ==============================================================================
+# 4. TESTING & COMPILATION ARTIFACTS
+# ==============================================================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+.build/
+*.egg-info/
+dist/
+build/
+
+# ==============================================================================
+# 5. OS SYSTEM TRASH & METADATA
+# ==============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+
+# ==============================================================================
+# 6. RAG RUNTIME ARTIFACTS
+# ==============================================================================
+*.log
+data/processed/
+models/
+weights/
+logs/
+chroma_db/
+.chroma/
+apps/api/.chroma/
+uploads/
+apps/api/uploads/
